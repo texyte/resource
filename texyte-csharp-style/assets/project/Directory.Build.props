@@ -1,0 +1,10 @@
+﻿<Project>
+  <PropertyGroup>
+    <Title>{Project}</Title>
+    <Description>{Description}</Description>
+    <Company>Texyte IT-Services</Company>
+    <Copyright>Copyright © Texyte {Year}</Copyright>
+    <Product>{Product}</Product>
+    <InformationalVersion>{Product} v1.0</InformationalVersion>
+  </PropertyGroup>
+</Project>

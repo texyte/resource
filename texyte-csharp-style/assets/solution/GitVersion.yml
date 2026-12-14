@@ -1,0 +1,12 @@
+mode: Mainline
+next-version: 1.1.0
+branches:
+  master:
+    regex: ^master$|^main$
+    tag: ''
+  feature:
+    regex: ^features?[/-]
+    tag: alpha
+ignore:
+  sha: []
+merge-message-formats: {}
