@@ -27,7 +27,7 @@ Explicit owner rules always win over what the framework code happens to do (mark
 - `<Nullable>disable</Nullable>` in every project **[owner]**; no `?` on reference types.
 - `RootNamespace` is the product namespace without technical suffixes (framework core: `Texyte.Framework`, not
   `Texyte.Framework.Core`); tests use `<Root>.UnitTest`, examples `<Root>.Example`.
-- `Directory.Build.props` carries the package metadata (Title, Description, Company `Texyte IT-Services`,
+- `Directory.Build.props` carries the package metadata (Title, Description, Company `Texyte Solutions GmbH`,
   Copyright `Copyright © Texyte <year>`, Product, InformationalVersion).
 
 ## 2. Folders and namespaces – always singular
